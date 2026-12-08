@@ -1,0 +1,7 @@
+Pour créer le raccourci :
+1. Décompresser complètement le dossier ration_web_v2.
+2. Double-cliquer UNE SEULE FOIS sur installer_raccourci.bat.
+3. Un raccourci nommé « Ration Web » sera créé sur le Bureau.
+4. Ensuite, utiliser seulement ce raccourci pour lancer le logiciel.
+
+Ne déplacez pas le dossier ration_web_v2 après avoir créé le raccourci. Si vous le déplacez, relancez installer_raccourci.bat.

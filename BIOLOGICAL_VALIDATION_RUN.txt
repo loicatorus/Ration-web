@@ -1,0 +1,39 @@
+{
+  "readiness": {
+    "items": {
+      "animal_inputs_and_group_types": true,
+      "exact_linear_solver": true,
+      "feed_analysis_import": true,
+      "nasem_dmi_equations": true,
+      "nasem_diet_level_de_me_nel": true,
+      "nasem_metabolizable_protein_and_amino_acids": true,
+      "nasem_mineral_absorption_and_requirements": false,
+      "nasem_vitamin_requirements": false,
+      "nasem_dry_transition_cow_model": true,
+      "comparison_to_recognized_nasem_python_demo": true
+    },
+    "biologically_validated": false
+  },
+  "field_benchmark": {
+    "name": "RTM 1GR Mathilde, 1 novembre 2026",
+    "animal_type": "Vaches en lait",
+    "expected": {
+      "dm_kg": 22.96,
+      "nel_mcal_kg_dm": 1.5618,
+      "cp_pct_dm": 15.575,
+      "ndf_pct_dm": 33.1651,
+      "starch_pct_dm": 23.5,
+      "fat_pct_dm": 3.6207
+    },
+    "tolerance": {
+      "dm_kg": 0.02,
+      "nel_mcal_kg_dm": 0.002,
+      "cp_pct_dm": 0.02,
+      "ndf_pct_dm": 0.03,
+      "starch_pct_dm": 0.02,
+      "fat_pct_dm": 0.02
+    },
+    "source": "RTM 1GR MATHILDE 1 NOVEMBRE 2026 (1).pdf"
+  },
+  "conclusion": "NON VALIDÉ BIOLOGIQUEMENT"
+}

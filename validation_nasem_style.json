@@ -1,0 +1,90 @@
+{
+  "case": "Validation mathématique de type NASEM",
+  "inputs": {
+    "ingredients": [
+      {
+        "name": "Fourrage A",
+        "dm": 90,
+        "cp": 10,
+        "nel": 1.5,
+        "cost": 0.2
+      },
+      {
+        "name": "Concentré B",
+        "dm": 90,
+        "cp": 30,
+        "nel": 2.0,
+        "cost": 0.5
+      }
+    ],
+    "ration": [
+      {
+        "i": 0,
+        "min": 0,
+        "max": 30,
+        "fixed": false,
+        "kg": 10
+      },
+      {
+        "i": 1,
+        "min": 0,
+        "max": 30,
+        "fixed": false,
+        "kg": 10
+      }
+    ],
+    "constraints": [
+      {
+        "key": "dm",
+        "name": "Matière sèche",
+        "min": 20,
+        "max": 20
+      },
+      {
+        "key": "cp",
+        "name": "Protéine brute",
+        "min": 16,
+        "max": 18
+      },
+      {
+        "key": "nel",
+        "name": "NEL",
+        "min": 1.6,
+        "max": 1.8
+      }
+    ]
+  },
+  "solution": {
+    "quantities": [
+      15.555555555555555,
+      6.666666666666666
+    ],
+    "cost": 6.444444444444445,
+    "status": "0",
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+  },
+  "calculated": {
+    "dm": 20.0,
+    "cp": 16.0,
+    "nel": 1.65,
+    "cost": 6.444444444444445
+  },
+  "expected": {
+    "quantities": [
+      15.5555555556,
+      6.6666666667
+    ]
+  },
+  "checks": {
+    "optimal_status": true,
+    "x_expected": true,
+    "y_expected": true,
+    "dm_exact": true,
+    "cp_min_met": true,
+    "nel_min_met": true,
+    "cost_matches": true,
+    "infeasible_detected": true
+  },
+  "infeasible_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)",
+  "all_pass": true
+}

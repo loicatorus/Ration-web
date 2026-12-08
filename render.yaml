@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ration-web
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: RATION_WEB_PASSWORD
+        sync: false
+      - key: PYTHONUNBUFFERED
+        value: "1"

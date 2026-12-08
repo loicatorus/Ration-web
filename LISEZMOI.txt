@@ -1,0 +1,13 @@
+RATION WEB EN LIGNE 1.0
+
+Ce projet est prêt pour un hébergement Docker.
+Fichiers principaux :
+- Dockerfile
+- render.yaml
+- server.py
+- index.html
+- manifest.json
+- sw.js
+- DEPLOIEMENT_EN_LIGNE.md
+
+La version est une PWA installable depuis Microsoft Edge après déploiement HTTPS.
